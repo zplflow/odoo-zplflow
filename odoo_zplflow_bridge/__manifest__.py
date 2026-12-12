@@ -1,6 +1,6 @@
 {
     'name': 'Zebra & Thermal Label Printing via ZplFlow',
-    'version': '18.0.1.0.0',
+    'version': '20.0.1.0.0',
     'summary': 'Direct high-speed Zebra thermal label printing (IPPS 631 TLS, Raw 9100, USB) via ZplFlow without CUPS or IoT Box',
     'category': 'Inventory/Delivery',
     'author': 'ZplFlow',
@@ -8,7 +8,7 @@
     'license': 'LGPL-3',
     'depends': ['stock', 'delivery'],
     'data': [
-        'security/ir.model.access.csv',
+        'security/ir.access.csv',
         'views/res_config_settings_views.xml',
         'views/zplflow_printer_views.xml',
         'views/stock_picking_views.xml',
